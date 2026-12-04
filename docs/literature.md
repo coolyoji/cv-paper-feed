@@ -1,7 +1,7 @@
 # Daily CV Paper Feed
 
-Last updated: 2026-12-03 06:46 Asia/Shanghai
-Archive days kept: 135
+Last updated: 2026-12-04 10:11 Asia/Shanghai
+Archive days kept: 136
 
 这是文献日报目录页。每天更新会生成一个独立 Markdown 文件，文件名就是日期；想看哪一天，直接点对应日期即可。HTML 文件单独放在 html/ 目录，仅作为网页预览备用。
 从 2026-07-09 开始，精读队列不再只追 COD 直系论文，而是优先寻找 COD 尚未充分使用、但可能迁移出新 idea 的计算机视觉方法。
@@ -9,10 +9,11 @@ Archive days kept: 135
 
 ## 最新日报
 
-- [2026-12-03 Markdown](md/2026-12-03.md) / [HTML 预览](html/2026-12-03.html)
+- [2026-12-04 Markdown](md/2026-12-04.md) / [HTML 预览](html/2026-12-04.html)
 
 ## 每日 Markdown 文件
 
+- [2026-12-04](md/2026-12-04.md) / [html](html/2026-12-04.html) - 2026-12-04 10:11，候选池 13856 篇
 - [2026-12-03](md/2026-12-03.md) / [html](html/2026-12-03.html) - 2026-12-03 06:46，候选池 13809 篇
 - [2026-12-02](md/2026-12-02.md) / [html](html/2026-12-02.html) - 2026-12-02 01:24，候选池 13737 篇
 - [2026-11-30](md/2026-11-30.md) / [html](html/2026-11-30.html) - 2026-11-30 17:54，候选池 13652 篇
